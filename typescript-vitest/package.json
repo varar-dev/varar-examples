@@ -10,9 +10,9 @@
   },
   "devDependencies": {
     "@types/node": "^26.4.1",
-    "@varar/core": "^0.8.0",
-    "@varar/varar": "^0.8.0",
-    "@varar/vitest": "^0.8.0",
+    "@varar/core": "^0.8.1",
+    "@varar/varar": "^0.8.1",
+    "@varar/vitest": "^0.8.1",
     "typescript": "^7.0.2",
     "vitest": "^5.0.0"
   },

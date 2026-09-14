@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "oathPath": "varar/yahtzee.md",
   "sourceHash": "fnv1a:c10cc12e",
   "examples": [

@@ -3,7 +3,7 @@ plugins {
 }
 
 // The released Varar version from Maven Central.
-val vararVersion = "0.8.0"
+val vararVersion = "0.8.1"
 
 repositories {
     mavenCentral()
