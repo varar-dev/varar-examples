@@ -4,14 +4,14 @@
   "sourceHash": "fnv1a:8eb1207a",
   "examples": [
     {
-      "name": "First I greet \"world\" okay? I think the greeting should be \"Hello, world!\"",
+      "name": "Hello, Varar",
       "status": "passed",
       "lines": [
         5
       ]
     },
     {
-      "name": "The expression `1+1` should evaluate to `2`",
+      "name": "Another example",
       "status": "passed",
       "lines": [
         11

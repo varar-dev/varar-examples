@@ -4,14 +4,14 @@
   "sourceHash": "fnv1a:f45255ca",
   "examples": [
     {
-      "name": "Uppercase each one:",
+      "name": "Tables and doc strings › Uppercase each one:",
       "status": "passed",
       "lines": [
         6
       ]
     },
     {
-      "name": "Greet Bob:",
+      "name": "Tables and doc strings › Greet Bob:",
       "status": "passed",
       "lines": [
         16

@@ -7,7 +7,7 @@ name = "var-example-python-unittest"
 version = "0.0.1"
 description = "Standalone sample: run Markdown oaths as unittest tests with Varar"
 requires-python = ">=3.12"
-dependencies = ["varar-unittest==0.8.1"]
+dependencies = ["varar-unittest==0.9.0"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/library_example", "src/roman_numerals_example", "src/yahtzee_example"]
