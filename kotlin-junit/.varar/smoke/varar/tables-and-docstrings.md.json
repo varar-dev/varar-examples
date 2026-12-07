@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "group": "smoke",
+  "oathPath": "varar/tables-and-docstrings.md",
+  "sourceHash": "fnv1a:f45255ca",
+  "examples": [
+    {
+      "name": "Tables and doc strings › Uppercase each one:",
+      "status": "skipped",
+      "lines": [
+        6
+      ]
+    },
+    {
+      "name": "Tables and doc strings › Greet Bob:",
+      "status": "skipped",
+      "lines": [
+        16
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "version": 3,
+  "group": "smoke",
+  "oathPath": "varar/roman-numerals.md",
+  "sourceHash": "fnv1a:a3b97c9a",
+  "examples": [
+    {
+      "name": "3 / III",
+      "status": "skipped",
+      "lines": [
+        7
+      ]
+    },
+    {
+      "name": "4 / IV",
+      "status": "skipped",
+      "lines": [
+        8
+      ]
+    },
+    {
+      "name": "8 / VIII",
+      "status": "skipped",
+      "lines": [
+        9
+      ]
+    },
+    {
+      "name": "9 / IX",
+      "status": "skipped",
+      "lines": [
+        10
+      ]
+    },
+    {
+      "name": "40 / XL",
+      "status": "skipped",
+      "lines": [
+        11
+      ]
+    },
+    {
+      "name": "90 / XC",
+      "status": "skipped",
+      "lines": [
+        12
+      ]
+    },
+    {
+      "name": "400 / CD",
+      "status": "skipped",
+      "lines": [
+        13
+      ]
+    },
+    {
+      "name": "944 / CMXLIV",
+      "status": "skipped",
+      "lines": [
+        14
+      ]
+    },
+    {
+      "name": "1984 / MCMLXXXIV",
+      "status": "skipped",
+      "lines": [
+        15
+      ]
+    },
+    {
+      "name": "2500 / MMD",
+      "status": "skipped",
+      "lines": [
+        16
+      ]
+    }
+  ]
+}

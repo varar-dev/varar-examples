@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "group": "smoke",
+  "oathPath": "varar/hello-varar.md",
+  "sourceHash": "fnv1a:8eb1207a",
+  "examples": [
+    {
+      "name": "Hello, Varar",
+      "status": "skipped",
+      "lines": [
+        5
+      ]
+    },
+    {
+      "name": "Another example",
+      "status": "skipped",
+      "lines": [
+        11
+      ]
+    }
+  ]
+}

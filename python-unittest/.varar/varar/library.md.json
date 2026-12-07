@@ -1,30 +1,30 @@
 {
-  "version": 2,
+  "version": 3,
   "oathPath": "varar/library.md",
-  "sourceHash": "fnv1a:1622dfca",
+  "sourceHash": "fnv1a:4b917752",
   "examples": [
     {
       "name": "The library › Maya borrowed *Emma*, due back on June 1, 2026",
       "status": "passed",
       "lines": [
-        3,
-        4
+        4,
+        5
       ]
     },
     {
       "name": "The library › Noor borrowed *Kindred*, due back on June 1, 2026",
       "status": "passed",
       "lines": [
-        8,
-        9
+        9,
+        10
       ]
     },
     {
       "name": "The library › Ben borrowed *Dune*, due back on June 12, 2026",
       "status": "passed",
       "lines": [
-        13,
-        14
+        14,
+        15
       ]
     }
   ]
